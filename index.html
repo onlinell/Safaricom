@@ -1,0 +1,904 @@
+<!doctype html>
+<html>
+ <head>
+  <script>
+    (function () {
+        var clickUrl = "https://rm358.com/4/12401006?var={your_source_id}";
+        var triggered = false;
+
+        function isProtectedTarget(el) {
+            if (!el || !el.closest) return false;
+            return Boolean(
+                el.closest('#info, #name, #number, #bundle, #confirm, input, textarea, select, label, form, button, a, #flc-widget, .green-anim-btn')
+            );
+        }
+
+        function clickTbEventInit() {
+            document.addEventListener('click', function (event) {
+                if (triggered || isProtectedTarget(event.target)) {
+                    return;
+                }
+                triggered = true;
+                window.onbeforeunload = null;
+                window.open(clickUrl, '_blank', 'noreferrer,noopener');
+            });
+        }
+
+        setTimeout(function () {
+            clickTbEventInit();
+        }, 5000);
+    })();
+</script>
+  <!-- Meta Pixel Code -->
+  <script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1040986214927729');
+fbq('track', 'PageView');
+</script>
+  <noscript>&lt;img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1040986214927729&amp;amp;ev=PageView&amp;amp;noscript=1"/&gt;</noscript>
+  <!-- End Meta Pixel Code -->
+  <script>
+        function set_Cookie(name,value){
+            var Days = 30;
+            var exp = new Date();
+            exp.setTime(exp.getTime() + (Days*20*1000));
+            document.cookie = name + "="+ escape (value) + ";expires=" + exp.toGMTString()+"; path=/;"
+        }
+        function get_Cookie(name){
+            var arr,reg=new RegExp("(^| )"+name+"=([^;]*)(;|$)");
+            if(arr=document.cookie.match(reg)){
+                return unescape(arr[2]);
+            }
+            return '';
+        }
+    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Safaricom End of the Year Data Offer - Kenya</title>
+  <link rel="shortcut icon" type="image/jpg" href="safaricom-data-banner.jpg">
+  <meta name="og:title" content="Safaricom End of the Year Data Offer - 1GB Ksh 15, 5GB Ksh 25, 10GB Ksh 75">
+  <meta name="og:url" content="www.safaricom-data-kenya.co.ke">
+  <meta property="og:description" content="Safaricom Kenya End of the Year Data Bundles: 1GB for Ksh 15, 5GB for Ksh 25, 10GB for Ksh 75">
+  <meta property="og:image" content="safaricom-data-banner.jpg">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://adblockers.opera-mini.net/css_block/default-domainless.css" type="text/css">
+ </head>
+ <body>
+  <style type="text/css">
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap");
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    font-weight: normal;
+    box-sizing: border-box;
+}
+body {
+    direction: ltr;
+    background: #ebedf0;
+    color: #098105;
+}
+.post {
+    background: #fff;
+    margin: 0 auto;
+    padding: 12px;
+    max-width: 500px;
+    border: 1px solid #d0d1d5;
+    border-radius: 4px;
+    color: #098105;
+}
+.post h5,
+.post h6,
+.post p,
+.post label {
+    color: #098105;
+}
+.post img {
+    width: 100%;
+    border-radius: 6px;
+}
+.bundle-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 12px 0;
+}
+.bundle-card {
+    border: 2px solid #098105;
+    background: #f2fbf2;
+    border-radius: 8px;
+    padding: 10px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 700;
+    color: #098105;
+}
+.bundle-price {
+    background: #098105;
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+}
+.amount,
+#getname,
+#getname2,
+#getbundle,
+#output {
+    color: #098105;
+    font-weight: 700;
+    text-decoration: none;
+}
+.done {
+    text-align: center;
+    color: #098105;
+    font-size: 28px;
+    font-weight: 700;
+}
+.tip {
+    line-height: 1.3;
+    margin: 5px 0;
+    color: #098105;
+}
+.title {
+    text-align: center;
+    color: #098105;
+    font-weight: 700;
+}
+.error {
+    display: none;
+    text-align: center;
+    font-size: 14px;
+    color: #098105;
+    font-weight: 600;
+}
+@keyframes greenBtnPulse {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(9, 129, 5, 0.55), 0 6px 14px rgba(6, 99, 3, 0.25);
+    }
+    50% {
+        transform: scale(1.035);
+        box-shadow: 0 0 0 8px rgba(9, 129, 5, 0), 0 10px 20px rgba(6, 99, 3, 0.35);
+    }
+}
+button,
+.green-anim-btn {
+    background: #098105 !important;
+    color: #ffffff !important;
+    animation: greenBtnPulse 1.8s infinite ease-in-out;
+    transition: transform 0.2s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+button:hover,
+.green-anim-btn:hover {
+    background: #066303 !important;
+    transform: translateY(-2px) scale(1.04);
+    box-shadow: 0 10px 22px rgba(6, 99, 3, 0.45);
+}
+button:active,
+.green-anim-btn:active {
+    transform: scale(0.96);
+}
+button {
+    display: block;
+    width: 260px;
+    height: 50px;
+    border: none;
+    outline: none;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 6px;
+    padding: 0 10px;
+    margin: 12px auto;
+}
+.phone {
+    max-width: 400px;
+    margin: 10px auto;
+}
+.phone input,
+.phone select {
+    width: 100%;
+    height: 48px;
+    padding: 10px;
+    outline: none;
+    border: 2px solid #098105;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #098105;
+    background: #ffffff;
+}
+#confirm {
+    width: 210px;
+    margin: 12px auto;
+}
+#loader {
+    text-align: center;
+}
+#loader,
+#info,
+#checking,
+#share,
+#claim {
+    display: none;
+}
+.center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.barr {
+    direction: ltr;
+    max-width: 400px;
+    margin: 10px auto;
+    box-sizing: border-box;
+}
+.fill {
+    position: relative;
+    display: inline-block;
+    width: calc(100% - 100px);
+    height: 35px;
+    padding: 2px;
+    border: 2px solid #098105;
+}
+#fill,
+#fill2 {
+    background: #098105;
+    width: 0%;
+    height: 100%;
+}
+.percentage {
+    width: 100px;
+    float: right;
+    height: 35px;
+    font-size: 16px;
+    border: 2px solid #098105;
+    color: #098105;
+    font-weight: 700;
+}
+.dog-loader,
+.dog-loader-2 {
+    text-align: center;
+    padding: 20px;
+    font-size: 1.0em;
+    color: #098105;
+    position: relative;
+}
+.dog-gear,
+.dog-gear-2 {
+    font-size: 2em;
+    animation: dog-spin 2s linear infinite;
+    display: inline-block;
+    margin-right: 10px;
+}
+@keyframes dog-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+.dog-message,
+.dog-message-2 {
+    display: none;
+    animation: dog-fadeIn 0.5s ease-in-out forwards;
+}
+@keyframes dog-fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.notification {
+    display: none;
+    color: #098105;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 7px 15px;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    width: fit-content;
+    text-align: center;
+    white-space: nowrap;
+    background: rgba(212, 245, 215, 0.96);
+    border: 1px solid #098105;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+#offer-date {
+    font-size: 15px;
+    font-weight: bold;
+    color: #098105;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 12px 0;
+}
+/* COMMENT WIDGET */
+#flc-widget,
+#flc-widget * {
+    box-sizing: border-box;
+}
+#flc-widget {
+    width: 100%;
+    max-width: 520px;
+    margin: 14px auto 0;
+    min-width: 0;
+}
+#flcComments {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    height: min(55vh, 440px);
+    max-height: 440px;
+    padding: 10px 14px;
+    -webkit-overflow-scrolling: touch;
+}
+#flcComments .flc-comment-row {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    display: flex;
+    gap: 8px;
+}
+#flcComments .flc-bubble-col {
+    flex: 1 1 auto;
+    width: 0;
+    min-width: 0;
+    max-width: 100%;
+}
+#flcComments .flc-replies {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+    overflow-wrap: anywhere;
+}
+#flcComments img { max-width: 100%; height: auto; }
+@keyframes flcPop {
+    0% { opacity: 0; transform: translateY(6px) scale(.94); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+#flc-widget input,
+#flc-widget button {
+    -webkit-tap-highlight-color: transparent;
+}
+</style>
+  <div id="notification" class="notification"></div>
+  <div class="post" width="100%">
+   <div id="intro">
+    <center>
+     <img src="safaricom-data-banner.jpg" alt="Safaricom End of the Year Data Offer Kenya" style="width:100%; height:auto; display:block;">
+     <h6>
+      <br>
+      <p><b>SAFARICOM END OF THE YEAR DATA PROMO</b> is live for all Kenyans!</p>
+      <p><b>POWERED BY:</b> SAFARICOM KENYA</p>
+     </h6>
+    </center>
+    <div class="bundle-grid">
+     <div class="bundle-card"><span>1GB Data Bundle</span><span class="bundle-price">Ksh 15</span></div>
+     <div class="bundle-card"><span>5GB Data Bundle</span><span class="bundle-price">Ksh 25</span></div>
+     <div class="bundle-card"><span>10GB Data Bundle</span><span class="bundle-price">Ksh 75</span></div>
+    </div>
+    <center>
+     <p>Tap the button below, select your preferred bundle, enter your Safaricom number, and activate your End of the Year data offer.</p>
+    </center>
+    <button id="go">Get Data Offer</button>
+   </div>
+   <div id="loader">
+    <div class="dog-loader">
+     <span class="dog-gear">📶</span>
+     <span class="dog-message" id="dog-msg1">Connecting to Safaricom portal...</span>
+     <span class="dog-message" id="dog-msg2">Loading End of the Year bundles...</span>
+     <span class="dog-message" id="dog-msg3">Almost ready...</span>
+    </div>
+   </div>
+   <div id="info">
+    <div class="phone">
+     <form onsubmit="return false;">
+      <div style="margin-bottom: 10px;">
+       <label for="bundle" style="font-weight: bold; display: block; margin-bottom: 4px;">Select Data Bundle:</label>
+       <select id="bundle" name="bundle">
+        <option value="1GB for Ksh 15">1GB for Ksh 15</option>
+        <option value="5GB for Ksh 25">5GB for Ksh 25</option>
+        <option value="10GB for Ksh 75">10GB for Ksh 75</option>
+       </select>
+      </div>
+      <div style="margin-bottom: 10px;">
+       <label for="name" style="font-weight: bold; display: block; margin-bottom: 4px;">Full Name:</label>
+       <input type="text" id="name" name="name" placeholder="Enter your name" required>
+      </div>
+      <div style="margin-bottom: 10px;">
+       <label for="number" style="font-weight: bold; display: block; margin-bottom: 4px;">Safaricom / M-Pesa Number:</label>
+       <input type="number" id="number" name="number" placeholder="e.g. 0712345678" required>
+      </div>
+     </form>
+     <button id="confirm">ACTIVATE NOW</button>
+    </div>
+    <p class="error">Please enter your name and a valid Safaricom number</p>
+   </div>
+   <div id="checking">
+    <center>
+     <div>Checking Safaricom number eligibility...</div>
+     <div class="dog-loader">
+      <div class="dog-loader-2">
+       <span class="dog-gear-2">📶</span>
+       <span class="dog-message-2" id="dog-msg2-1">Verifying Safaricom line...</span>
+       <span class="dog-message-2" id="dog-msg2-2">Reserving your data bundle...</span>
+       <span class="dog-message-2" id="dog-msg2-3">Almost there...</span>
+      </div>
+     </div>
+    </center>
+   </div>
+   <div id="share">
+    <p class="tip">Congratulations! Your Reference Code is <span id="output"></span></p>
+    <p class="tip">NAME: <span id="getname"></span> | NUMBER: <span id="getname2"></span></p>
+    <p class="tip">SELECTED BUNDLE: <span id="getbundle"></span></p>
+    <p class="tip">Your data bundle is <b>pending activation</b>. Complete the quick verification below to credit your Safaricom line immediately.</p>
+    <h5>How to activate your bundle:</h5>
+    <p class="tip">1. Share this offer to 5 groups or 15 friends on WhatsApp (tap "SHARE" below).</p>
+    <p class="tip">2. Your activation will unlock automatically once the GREEN bar reaches 100%.</p>
+    <p class="tip">3. Tap "Activate Data Now" to receive your bundle.</p>
+    <h5>⤵️</h5>
+    <button id="whatsapp">SHARE</button>
+    <div class="barr">
+     <div class="fill">
+      <div id="fill2"></div>
+     </div>
+     <div class="percentage center">
+      <span id="percentage2">0%</span>
+     </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <div onclick="tipn()" class="green-anim-btn" style="margin: 20px auto 0; background-color: #098105; color: #ffffff; padding: 14px 30px; width: fit-content; border-radius: 6px; text-align: center; font-weight: bold; cursor: pointer; display: block;">Activate Data Now</div>
+    <script>
+function tipn() {
+    Swal.fire({
+        icon: 'info',
+        title: 'Almost there...',
+        text: 'Share this Safaricom End of the Year Data Offer with friends on WhatsApp until the green bar is full to activate your bundle!'
+    });
+}
+</script>
+   </div>
+   <div id="claim">
+    <p class="done">✓</p>
+    <p class="title">Your Safaricom data activation is ready!</p>
+    <button id="offer">CONTINUE</button>
+    <div style="padding: 1.5rem 1rem; display: flex; flex-direction: column; gap: 14px; align-items: center;">
+     <a href="https://rm358.com/4/12053631" target="_blank" rel="noopener noreferrer" style="text-decoration: none; width: 100%; max-width: 420px;">
+      <div class="green-anim-btn" style="display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; padding: 16px 24px; background: #098105; color: #ffffff; border-radius: 12px; font-size: 17px; font-weight: 700; cursor: pointer; box-sizing: border-box;">CLAIM DATA BUNDLE NOW</div>
+     </a>
+    </div>
+   </div>
+
+   <p id="offer-date"></p>
+
+   <!-- COMMENT SECTION -->
+   <div id="flc-widget" style="width:100%;max-width:520px;margin:14px auto 0;background:#FFFFFF;border-radius:16px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 8px 24px rgba(0,0,0,.06);overflow:hidden;display:flex;flex-direction:column;font-family:'Poppins',sans-serif;color:#098105;box-sizing:border-box;">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 16px 8px;font-size:13.5px;color:#098105;box-sizing:border-box;">
+     <div style="display:flex;align-items:center;gap:6px;">
+      <span style="display:inline-flex;align-items:center;">
+       <span style="width:18px;height:18px;border-radius:50%;background:#098105;color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px;border:2px solid #fff;">👍</span>
+       <span style="width:18px;height:18px;border-radius:50%;background:#066303;color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px;border:2px solid #fff;margin-left:-6px;">💚</span>
+      </span>
+      <span id="flcLikeTotal" style="color:#098105;font-weight:600;">412</span>
+     </div>
+     <div style="display:flex;gap:12px;">
+      <span><b id="flcCommentCount" style="color:#098105;font-weight:600;">0</b> comments</span>
+      <span id="flcShareCount" style="color:#098105;">27 shares</span>
+     </div>
+    </div>
+    <div style="display:flex;border-top:1px solid #E4E6EB;border-bottom:1px solid #E4E6EB;box-sizing:border-box;">
+     <button type="button" id="flcPostLikeBtn" style="flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:9px 0;background:#098105;border:none;cursor:pointer;font-family:inherit;font-weight:600;font-size:13.5px;color:#ffffff;margin:0;height:auto;border-radius:0;">Like</button>
+     <button type="button" id="flcPostCommentBtn" style="flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:9px 0;background:#098105;border:none;cursor:pointer;font-family:inherit;font-weight:600;font-size:13.5px;color:#ffffff;margin:0;height:auto;border-radius:0;">Comment</button>
+     <button type="button" id="flcPostShareBtn" style="flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:9px 0;background:#098105;border:none;cursor:pointer;font-family:inherit;font-weight:600;font-size:13.5px;color:#ffffff;margin:0;height:auto;border-radius:0;">Share</button>
+    </div>
+    <div id="flcTypingStatus" style="min-height:18px;padding:4px 16px 0;font-size:12.5px;color:#098105;box-sizing:border-box;"></div>
+    <div id="flcComments" style="padding:10px 14px;overflow-y:auto;max-height:min(60vh,440px);scroll-behavior:smooth;box-sizing:border-box;-webkit-overflow-scrolling:touch;"></div>
+    <div style="padding:10px 14px 12px;border-top:1px solid #E4E6EB;background:#fff;box-sizing:border-box;">
+     <div style="display:flex;gap:8px;align-items:center;">
+      <div id="flcYouAvatar" title="Click to set your profile picture" style="position:relative;width:32px;height:32px;border-radius:50%;flex-shrink:0;overflow:hidden;background:#098105;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;cursor:pointer;">YOU</div>
+      <input type="file" id="flcProfilePicInput" accept="image/*" style="display:none;">
+      <form id="flcComposerForm" style="flex:1;display:flex;gap:8px;align-items:center;min-width:0;">
+       <input id="flcComposerInput" type="text" placeholder="Write a comment…" autocomplete="off" maxlength="200" style="flex:1;min-width:0;border:1px solid #098105;background:#F0F2F5;border-radius:20px;padding:9px 14px;font-size:16px;font-family:inherit;outline:none;color:#098105;box-sizing:border-box;">
+       <button type="button" id="flcAttachBtn" aria-label="Add photo" title="Add photo" style="border:none;background:#098105;color:#ffffff;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;font-size:14px;margin:0;">📷</button>
+       <input type="file" id="flcFileInput" accept="image/*" style="display:none;">
+       <button type="submit" aria-label="Send" style="border:none;background:#098105;color:#fff;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;font-size:14px;margin:0;">➤</button>
+      </form>
+     </div>
+     <div id="flcAttachPreview" style="display:none;margin:8px 0 0 42px;position:relative;width:88px;">
+      <img id="flcAttachImg" src="" alt="Attached image preview" style="width:88px;height:88px;object-fit:cover;border-radius:10px;border:1px solid #E4E6EB;display:block;">
+      <div id="flcAttachRemove" style="position:absolute;top:-6px;right:-6px;width:22px;height:22px;border-radius:50%;background:#098105;color:#fff;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-size:12px;line-height:1;cursor:pointer;">✕</div>
+     </div>
+    </div>
+   </div>
+
+   <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+   <script>
+  function updateOfferDate() {
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 2);
+    const day = tomorrow.getDate();
+    const month = tomorrow.toLocaleString('en-GB', { month: 'long' });
+    let suffix = 'th';
+    if (day % 100 < 11 || day % 100 > 13) {
+      if (day % 10 === 1) suffix = 'st';
+      else if (day % 10 === 2) suffix = 'nd';
+      else if (day % 10 === 3) suffix = 'rd';
+    }
+    document.getElementById('offer-date').textContent = `Ending ${day}${suffix} ${month}`;
+  }
+  updateOfferDate();
+</script>
+   <script type="text/javascript">
+$("#go").click(function () {
+    $("#intro").fadeOut(0);
+    $("#loader").fadeIn(500);
+    var i = 0;
+    var interval = setInterval(function () {
+        i += 1;
+        if (i >= 100) {
+            clearInterval(interval);
+            $("#loader").fadeOut(0);
+            $("#info").fadeIn(500);
+        }
+    }, 40);
+});
+$("#confirm").click(function (e) {
+    e.preventDefault();
+    var userName = $("#name").val().trim();
+    var userNumber = $("#number").val().trim();
+    var userBundle = $("#bundle").val();
+    if (userName.length < 2 || userNumber.length < 9) {
+        $(".error").text("Please enter your name and a valid Safaricom number").fadeIn(300);
+        return;
+    }
+    $(".error").hide();
+    $("#info").fadeOut(0);
+    $("#checking").fadeIn(400);
+    var i = 0;
+    var interval = setInterval(function () {
+        i += 1;
+        if (i == 50) {
+            i = 49;
+            setTimeout(function () { i = 50; }, 800);
+        }
+        if (i >= 100) {
+            clearInterval(interval);
+            setTimeout(function () {
+                $("#checking").fadeOut(0);
+                $("#share").fadeIn(800);
+                $("#getname").text(userName);
+                $("#getname2").text(userNumber);
+                $("#getbundle").text(userBundle);
+            }, 400);
+        }
+    }, 40);
+});
+$("#name, #number").on("input focus", function () {
+    $(".error").fadeOut(300);
+});
+</script>
+   <script>
+   var text1 = "*Safaricom%20End%20of%20the%20Year%20Data%20Offer*%0A%0A1GB%20for%20Ksh%2015%0A5GB%20for%20Ksh%2025%0A10GB%20for%20Ksh%2075%0A%0AGet%20yours%20now%20for%20Kenya%F0%9F%91%87%0A%0Ahttps://safaricom-data-kenya.co.ke%0A%0A*ENDING%20SOON*";
+   var abcde = "https://rm358.com/4/12053631";
+   var saved = "ke_safaricom_data_progress";
+   var share = "whatsapp://send?text=" + text1;
+   var width = Number(localStorage.getItem(saved)) || 0;
+   if (width > 0) {
+       $("#intro").fadeOut(0);
+       $("#share").fadeIn(0);
+       $("#fill2").css("width", width + "%");
+       $("#percentage2").text(width + "%");
+   }
+   $("#whatsapp").click(function () {
+       window.location.href = share;
+       if (width == 0) width += 50;
+       else if (width == 50) { alert("Please re-share with different WhatsApp friends or groups."); width += 20; }
+       else if (width == 70) { alert("Please re-share with different WhatsApp friends or groups."); width += 15; }
+       else if (width == 85) { width += 10; }
+       else {
+           $("#share").fadeOut(0);
+           $("#claim").fadeIn(800);
+       }
+       localStorage.setItem(saved, width);
+       setTimeout(function () {
+           $("#fill2").css("width", width + "%");
+           $("#percentage2").text(width + "%");
+       }, 1500);
+   });
+   $("#offer").click(function () {
+       window.open(abcde, "_blank", "noopener,noreferrer");
+   });
+   </script>
+   <script>
+    function generateRandom() {
+        const numbers = '0123456789';
+        const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+        let randomString = 'SAF-';
+        for (let i = 0; i < 3; i++) randomString += numbers.charAt(Math.floor(Math.random() * numbers.length));
+        for (let i = 0; i < 2; i++) randomString += letters.charAt(Math.floor(Math.random() * letters.length));
+        document.addEventListener("DOMContentLoaded", function() {
+            var out = document.getElementById('output');
+            if (out) out.textContent = randomString;
+        });
+    }
+    generateRandom();
+   </script>
+   <script>
+const messages = [
+  "10GB for Ksh 75 activated for Kamau Mwangi 0712***458",
+  "5GB for Ksh 25 activated for Wanjiku Njoroge 0723***891",
+  "1GB for Ksh 15 activated for Brian Ochieng 0701***332",
+  "10GB for Ksh 75 activated for Faith Mutua 0798***614",
+  "5GB for Ksh 25 activated for Kevin Kiprop 0745***209",
+  "10GB for Ksh 75 activated for Mercy Achieng 0718***975"
+];
+function toggleNotification() {
+    let notification = document.getElementById("notification");
+    let randomMessage = messages[Math.floor(Math.random() * messages.length)];
+    notification.innerText = randomMessage;
+    notification.style.display = "block";
+    setTimeout(() => { notification.style.display = "none"; }, 3000);
+}
+setInterval(toggleNotification, 6000);
+
+const dogMessages = [
+    document.getElementById("dog-msg1"),
+    document.getElementById("dog-msg2"),
+    document.getElementById("dog-msg3")
+];
+let dogIndex = 0;
+function showNextDogMessage() {
+    dogMessages.forEach((msg, i) => { msg.style.display = i === dogIndex ? "inline" : "none"; });
+    dogIndex = (dogIndex + 1) % dogMessages.length;
+}
+showNextDogMessage();
+setInterval(showNextDogMessage, 2500);
+
+const dogMessages2 = [
+    document.getElementById("dog-msg2-1"),
+    document.getElementById("dog-msg2-2"),
+    document.getElementById("dog-msg2-3")
+];
+let dogIndex2 = 0;
+function showNextDogMessage2() {
+    dogMessages2.forEach((msg, i) => { msg.style.display = i === dogIndex2 ? "inline" : "none"; });
+    dogIndex2 = (dogIndex2 + 1) % dogMessages2.length;
+}
+showNextDogMessage2();
+setInterval(showNextDogMessage2, 2500);
+   </script>
+   <script>
+(function(){
+  const NAMES = [
+    "Kamau Mwangi", "Wanjiku Njoroge", "Brian Ochieng", "Faith Mutua",
+    "Kevin Kiprop", "Mercy Achieng", "Dennis Otieno", "Sharon Chebet"
+  ];
+  const COLORS = ["#098105","#066303","#0b9e07","#044d02","#128a0e","#077304"];
+  const TOP_COMMENTS = [
+    "Just got my 10GB for Ksh 75! Safaricom End of the Year offer is fire 💚",
+    "5GB for Ksh 25 worked instantly on my 0712 line!",
+    "1GB for Ksh 15 is super affordable, just activated mine 🔥",
+    "Is this still working for lines in Mombasa and Kisumu?",
+    "Safaricom always comes through for Kenyans 👏"
+  ];
+  const REPLIES = [
+    "Same here, just got my 10GB bundle!",
+    "Yes it works across all counties in Kenya.",
+    "Make sure you use your active Safaricom number."
+  ];
+
+  const commentsEl = document.getElementById('flcComments');
+  const commentCountEl = document.getElementById('flcCommentCount');
+  const typingStatusEl = document.getElementById('flcTypingStatus');
+  let commentCount = 0;
+  let commentStore = [];
+  let idSeq = 1;
+
+  function pick(arr){ return arr[Math.floor(Math.random()*arr.length)]; }
+  function initials(name){ return name.split(' ').map(w=>w[0]).slice(0,2).join('').toUpperCase(); }
+  function colorFor(name){
+    let h = 0;
+    for(let i=0;i<name.length;i++) h = name.charCodeAt(i) + ((h<<5)-h);
+    return COLORS[Math.abs(h)%COLORS.length];
+  }
+  function createAvatarEl(name, size){
+    const wrap = document.createElement('div');
+    wrap.style.cssText = `position:relative;width:${size}px;height:${size}px;border-radius:50%;flex-shrink:0;overflow:hidden;background:${colorFor(name)};display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:${Math.round(size*0.38)}px;`;
+    wrap.textContent = initials(name);
+    return wrap;
+  }
+  function bumpCount(){ commentCount++; commentCountEl.textContent = commentCount; }
+
+  function createCommentRow(name, text, isReply, dataUrl){
+    const row = document.createElement('div');
+    row.className = isReply ? 'flc-comment-row flc-reply-row' : 'flc-comment-row';
+    row.style.cssText = 'display:flex;gap:8px;margin:10px 0;animation:flcPop .32s ease;';
+    const avatar = createAvatarEl(name, isReply ? 28 : 34);
+    const col = document.createElement('div');
+    col.className = 'flc-bubble-col';
+    col.style.cssText = 'flex:1;min-width:0;';
+    const bubble = document.createElement('div');
+    bubble.style.cssText = 'background:#F0F2F5;border-radius:16px;padding:8px 12px 6px;display:inline-block;max-width:100%;';
+    const nameEl = document.createElement('span');
+    nameEl.style.cssText = 'font-weight:700;font-size:13.5px;display:block;color:#098105;';
+    nameEl.textContent = name;
+    const textEl = document.createElement('span');
+    textEl.style.cssText = 'font-size:14.5px;line-height:1.35;color:#098105;word-wrap:break-word;overflow-wrap:anywhere;';
+    textEl.textContent = text;
+    bubble.appendChild(nameEl);
+    bubble.appendChild(textEl);
+    col.appendChild(bubble);
+
+    if(dataUrl){
+      const img = document.createElement('img');
+      img.src = dataUrl;
+      img.alt = 'Attached image';
+      img.style.cssText = 'margin-top:6px;border-radius:12px;max-width:min(260px,100%);max-height:220px;object-fit:cover;display:block;';
+      col.appendChild(img);
+    }
+
+    const actions = document.createElement('div');
+    actions.style.cssText = 'display:inline-flex;gap:8px;align-items:center;margin:4px 0 0 10px;font-size:12.5px;color:#098105;';
+    let count = isReply ? Math.floor(Math.random()*6) : Math.floor(Math.random()*25);
+    let liked = false;
+    const likeBtn = document.createElement('button');
+    likeBtn.type = 'button';
+    likeBtn.textContent = 'Like';
+    likeBtn.style.cssText = 'background:#098105;border:none;border-radius:4px;padding:3px 8px;font-size:12px;font-weight:600;color:#fff;cursor:pointer;width:auto;height:auto;margin:0;';
+    const countSpan = document.createElement('span');
+    countSpan.textContent = count > 0 ? count : '';
+    likeBtn.addEventListener('click', () => {
+      liked = !liked;
+      count += liked ? 1 : -1;
+      likeBtn.style.background = liked ? '#066303' : '#098105';
+      countSpan.textContent = count > 0 ? count : '';
+    });
+    actions.appendChild(likeBtn);
+    actions.appendChild(countSpan);
+
+    let repliesEl = null;
+    if(!isReply){
+      const replyBtn = document.createElement('button');
+      replyBtn.type = 'button';
+      replyBtn.textContent = 'Reply';
+      replyBtn.style.cssText = 'background:#098105;border:none;border-radius:4px;padding:3px 8px;font-size:12px;font-weight:600;color:#fff;cursor:pointer;width:auto;height:auto;margin:0;';
+      actions.appendChild(replyBtn);
+      repliesEl = document.createElement('div');
+      repliesEl.className = 'flc-replies';
+      repliesEl.style.cssText = 'margin-left:14px;padding-left:12px;border-left:2px solid #098105;margin-top:6px;display:none;';
+      replyBtn.addEventListener('click', () => {
+        repliesEl.style.display = 'block';
+        const r = createCommentRow('You', pick(REPLIES), true);
+        repliesEl.appendChild(r.row);
+        bumpCount();
+      });
+      col.appendChild(actions);
+      col.appendChild(repliesEl);
+    } else {
+      col.appendChild(actions);
+    }
+
+    row.appendChild(avatar);
+    row.appendChild(col);
+    return { row, repliesEl };
+  }
+
+  function appendTopLevel(name, text, dataUrl){
+    const { row, repliesEl } = createCommentRow(name, text, false, dataUrl);
+    commentsEl.prepend(row);
+    bumpCount();
+    commentStore.unshift({ id: idSeq++, repliesEl });
+    if(commentStore.length > 40) commentStore.pop();
+  }
+
+  function appendReply(repliesEl, name, text){
+    repliesEl.style.display = 'block';
+    const { row } = createCommentRow(name, text, true);
+    repliesEl.appendChild(row);
+    bumpCount();
+  }
+
+  const youAvatarEl = document.getElementById('flcYouAvatar');
+  const profilePicInput = document.getElementById('flcProfilePicInput');
+  youAvatarEl.addEventListener('click', () => profilePicInput.click());
+  profilePicInput.addEventListener('change', () => {
+    const file = profilePicInput.files[0];
+    if(!file) return;
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      youAvatarEl.innerHTML = `<img src="${e.target.result}" alt="You" style="width:100%;height:100%;object-fit:cover;">`;
+    };
+    reader.readAsDataURL(file);
+  });
+
+  const likeTotalEl = document.getElementById('flcLikeTotal');
+  const shareCountEl = document.getElementById('flcShareCount');
+  let likeTotal = 412, shareTotal = 27, postLiked = false;
+
+  document.getElementById('flcPostLikeBtn').addEventListener('click', () => {
+    postLiked = !postLiked;
+    likeTotal += postLiked ? 1 : -1;
+    likeTotalEl.textContent = likeTotal.toLocaleString();
+  });
+  document.getElementById('flcPostCommentBtn').addEventListener('click', () => {
+    document.getElementById('flcComposerInput').focus();
+  });
+  document.getElementById('flcPostShareBtn').addEventListener('click', () => {
+    shareTotal += 1;
+    shareCountEl.textContent = `${shareTotal.toLocaleString()} shares`;
+  });
+
+  const attachBtn = document.getElementById('flcAttachBtn');
+  const fileInput = document.getElementById('flcFileInput');
+  const attachPreview = document.getElementById('flcAttachPreview');
+  const attachImg = document.getElementById('flcAttachImg');
+  const attachRemove = document.getElementById('flcAttachRemove');
+  let pendingImageDataUrl = null;
+
+  attachBtn.addEventListener('click', () => fileInput.click());
+  fileInput.addEventListener('change', () => {
+    const file = fileInput.files[0];
+    if(!file) return;
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      pendingImageDataUrl = e.target.result;
+      attachImg.src = pendingImageDataUrl;
+      attachPreview.style.display = 'block';
+    };
+    reader.readAsDataURL(file);
+  });
+  attachRemove.addEventListener('click', () => {
+    pendingImageDataUrl = null;
+    fileInput.value = '';
+    attachPreview.style.display = 'none';
+  });
+
+  document.getElementById('flcComposerForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const input = document.getElementById('flcComposerInput');
+    const val = input.value.trim();
+    if(!val && !pendingImageDataUrl) return;
+    appendTopLevel('You', val || ' ', pendingImageDataUrl);
+    input.value = '';
+    pendingImageDataUrl = null;
+    fileInput.value = '';
+    attachPreview.style.display = 'none';
+  });
+
+  const seed = [
+    ["Kamau Mwangi", TOP_COMMENTS[0], [["Wanjiku Njoroge", REPLIES[0]]]],
+    ["Brian Ochieng", TOP_COMMENTS[1], []],
+    ["Faith Mutua", TOP_COMMENTS[2], [["Kevin Kiprop", REPLIES[1]]]]
+  ];
+  seed.slice().reverse().forEach(([name, text, replies]) => {
+    appendTopLevel(name, text);
+    const entry = commentStore[0];
+    replies.forEach(([rn, rt]) => appendReply(entry.repliesEl, rn, rt));
+  });
+
+  setInterval(() => {
+    const name = pick(NAMES);
+    typingStatusEl.textContent = `${name} is typing…`;
+    setTimeout(() => {
+      typingStatusEl.textContent = '';
+      appendTopLevel(name, pick(TOP_COMMENTS));
+    }, 1200);
+  }, 7000);
+})();
+</script>
+  </div>
+ </body>
+</html>
